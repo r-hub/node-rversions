@@ -1,3 +1,7 @@
+# 2.4.29
+
+* Add Fedora 45 support.
+
 # 2.4.28
 
 * New `manylinux_2_28` Linux platform, with x86_64 and aarch64 builds
