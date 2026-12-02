@@ -1,3 +1,9 @@
+# 2.4.30
+
+* `manylinux_2_28` builds now come from the Posit CDN
+  (https://github.com/rstudio/r-builds), instead of
+  https://github.com/r-hub/R/releases.
+
 # 2.4.29
 
 * Add Fedora 45 support.
